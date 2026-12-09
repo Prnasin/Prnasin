@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#160f2e"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0"/><stop offset=".5" stop-color="#f472b6" stop-opacity=".7"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="1000" height="330" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+
+    /* code lines typing on the laptop */
+    .code { transform-box: fill-box; transform-origin: left; animation: type 6s ease-in-out infinite; }
+    .c2 { animation-delay: .4s } .c3 { animation-delay: .8s } .c4 { animation-delay: 1.2s }
+    @keyframes type { 0% { transform: scaleX(0) } 20%,85% { transform: scaleX(1) } 100% { transform: scaleX(0) } }
+
+    /* good package: travels the whole pipeline */
+    .good { animation: good 6s linear infinite; }
+    @keyframes good { 0% { transform: translateX(0); opacity: 0 } 5% { opacity: 1 } 88% { opacity: 1 } 92%,100% { transform: translateX(700px); opacity: 0 } }
+    /* vulnerable package: stopped at the shield */
+    .bad { animation: bad 6s linear infinite; animation-delay: 3s; opacity: 0 }
+    @keyframes bad { 0% { transform: translateX(0); opacity: 0 } 5% { opacity: 1 } 60% { transform: translateX(470px); opacity: 1 } 64% { transform: translateX(455px) rotate(0); opacity: 1 } 75%,100% { transform: translateX(455px) translateY(60px); opacity: 0 } }
+    .block { opacity: 0; animation: block 6s infinite; animation-delay: 3s }
+    @keyframes block { 0%,58% { opacity: 0 } 61%,75% { opacity: 1 } 80%,100% { opacity: 0 } }
+
+    /* container stacking */
+    .stack { animation: stack 6s ease-in-out infinite; }
+    .s2 { animation-delay: .3s } .s3 { animation-delay: .6s }
+    @keyframes stack { 0%,10% { transform: translateY(-14px); opacity: 0 } 22%,85% { transform: translateY(0); opacity: 1 } 100% { opacity: 0 } }
+
+    /* scanner beam */
+    .scan { animation: scan 2s ease-in-out infinite; }
+    @keyframes scan { 0%,100% { transform: translateY(0) } 50% { transform: translateY(64px) } }
+
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { transform: scale(1) } 50% { transform: scale(1.06) } }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2.6s ease-out infinite; }
+    @keyframes ring { 0% { transform: scale(.7); opacity: .8 } 100% { transform: scale(1.5); opacity: 0 } }
+
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-7px) } }
+    .rocket { animation: launch 6s ease-in infinite; }
+    @keyframes launch { 0%,80% { transform: translate(0,0); opacity: 1 } 95% { transform: translate(18px,-70px); opacity: 0 } 96% { transform: translate(0,0); opacity: 0 } 100% { opacity: 1 } }
+    .flame { animation: flame .25s ease-in-out infinite alternate; }
+    @keyframes flame { from { opacity: .5 } to { opacity: 1 } }
+
+    .dash { animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24 } }
+    .twinkle { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: .9 } }
+    .lbl { animation: lbl 6s infinite; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="330" fill="url(#bg)"/>
+    <circle cx="650" cy="150" r="260" fill="url(#glow)"/>
+    <g fill="#e0e7ff">
+      <circle class="twinkle" cx="60" cy="40" r="1.5"/><circle class="twinkle" style="animation-delay:1s" cx="330" cy="30" r="1.2"/>
+      <circle class="twinkle" style="animation-delay:2s" cx="560" cy="45" r="1.5"/><circle class="twinkle" style="animation-delay:.5s" cx="960" cy="290" r="1.4"/>
+      <circle class="twinkle" style="animation-delay:1.5s" cx="420" cy="300" r="1.1"/><circle class="twinkle" style="animation-delay:2.4s" cx="760" cy="30" r="1.3"/>
+    </g>
+
+    <text class="mono" x="500" y="38" font-size="15" fill="#94a3b8" text-anchor="middle">what I do: <tspan fill="#5eead4">turn code into software that ships safely</tspan></text>
+
+    <!-- conveyor -->
+    <line x1="120" y1="190" x2="890" y2="190" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    <line class="dash" x1="120" y1="190" x2="890" y2="190" stroke="#5eead4" stroke-width="2" stroke-dasharray="8 16" opacity=".6"/>
+
+    <!-- 1. laptop (commit) -->
+    <g transform="translate(70,110)">
+      <rect x="0" y="0" width="110" height="70" rx="6" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+      <rect class="code" x="10" y="12" width="60" height="6" rx="3" fill="#a78bfa"/>
+      <rect class="code c2" x="18" y="25" width="74" height="6" rx="3" fill="#22d3ee"/>
+      <rect class="code c3" x="18" y="38" width="48" height="6" rx="3" fill="#f472b6"/>
+      <rect class="code c4" x="10" y="51" width="66" height="6" rx="3" fill="#34d399"/>
+      <path d="M-10 74 H120 L112 84 H-2 Z" fill="#334155"/>
+    </g>
+
+    <!-- 2. container build -->
+    <g transform="translate(270,118)">
+      <rect class="stack s3" x="10" y="0" width="60" height="18" rx="3" fill="#3b82f6"/>
+      <rect class="stack s2" x="0" y="22" width="80" height="18" rx="3" fill="#2563eb"/>
+      <rect class="stack" x="0" y="44" width="80" height="18" rx="3" fill="#1d4ed8"/>
+      <g fill="#93c5fd" opacity=".7"><rect x="8" y="49" width="4" height="8"/><rect x="20" y="49" width="4" height="8"/><rect x="32" y="49" width="4" height="8"/><rect x="44" y="49" width="4" height="8"/><rect x="56" y="49" width="4" height="8"/><rect x="68" y="49" width="4" height="8"/></g>
+    </g>
+
+    <!-- 3. scanner -->
+    <g transform="translate(450,104)">
+      <path d="M0 0 H90 V80 H0 Z" fill="none" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 6" class="dash"/>
+      <rect class="scan" x="4" y="4" width="82" height="10" fill="url(#beam)"/>
+      <circle cx="45" cy="40" r="18" fill="none" stroke="#f9a8d4" stroke-width="3"/>
+      <line x1="58" y1="53" x2="70" y2="65" stroke="#f9a8d4" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- 4. shield (zero trust gate) -->
+    <g transform="translate(640,96)">
+      <circle class="ring" cx="45" cy="50" r="44" fill="none" stroke="#22d3ee" stroke-width="2"/>
+      <g class="pulse">
+        <path d="M45 0 L88 16 V52 C88 80 70 98 45 108 C20 98 2 80 2 52 V16 Z" fill="url(#shield)"/>
+        <path d="M27 54 L40 67 L64 40" fill="none" stroke="#ecfeff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g class="block">
+        <circle cx="-6" cy="94" r="15" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>
+        <path d="M-12 88 L0 100 M0 88 L-12 100" stroke="#fecaca" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- 5. cloud + rocket (deploy) -->
+    <g transform="translate(810,96)"><g class="float">
+      <path d="M20 80 C0 80 0 52 22 50 C24 28 54 22 64 40 C74 28 104 34 100 58 C118 60 118 80 100 80 Z" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+      <g class="rocket">
+        <g transform="translate(48,20)">
+          <path d="M10 0 C18 8 20 22 16 34 H4 C0 22 2 8 10 0 Z" fill="#e2e8f0"/>
+          <circle cx="10" cy="15" r="4" fill="#22d3ee"/>
+          <path d="M4 26 L-3 36 L4 34 Z M16 26 L23 36 L16 34 Z" fill="#f472b6"/>
+          <path class="flame" d="M5 35 L10 48 L15 35 Z" fill="#fbbf24"/>
+        </g>
+      </g>
+    </g></g>
+
+    <!-- moving packages -->
+    <g class="good"><rect x="150" y="178" width="22" height="22" rx="4" fill="#34d399"/><path d="M155 189 L160 194 L168 184" stroke="#052e16" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+    <g class="bad"><rect x="150" y="178" width="22" height="22" rx="4" fill="#f87171"/><text x="161" y="195" font-size="14" text-anchor="middle">🐞</text></g>
+
+    <!-- labels -->
+    <g class="mono" font-size="14" text-anchor="middle">
+      <text x="125" y="240" fill="#c4b5fd">commit</text>
+      <text x="310" y="240" fill="#93c5fd">containerize</text>
+      <text x="495" y="240" fill="#f9a8d4">scan CVEs</text>
+      <text x="685" y="240" fill="#67e8f9">zero-trust gate</text>
+      <text x="870" y="240" fill="#6ee7b7">deploy ☁</text>
+    </g>
+    <g class="sans" font-size="12" text-anchor="middle" fill="#64748b">
+      <text x="125" y="260">clean code</text>
+      <text x="310" y="260">Docker · K8s</text>
+      <text x="495" y="260">Trivy · EPSS · KEV</text>
+      <text x="685" y="260">bugs stop here</text>
+      <text x="870" y="260">AWS · CI/CD</text>
+    </g>
+    <text class="sans" x="485" y="305" font-size="14" fill="#94a3b8" text-anchor="end">🟢 safe builds go live</text>
+    <text class="sans" x="500" y="305" font-size="14" fill="#475569" text-anchor="middle">|</text>
+    <text class="sans" x="515" y="305" font-size="14" fill="#94a3b8">🔴 vulnerable builds get blocked at the gate</text>
+  </g>
+  <rect x="1" y="1" width="998" height="328" rx="20" fill="none" stroke="#2e3a6b"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMzY2YzYyZi1mMzcyLTRkMWItYTRiOS1lMmE2ZWFiNDlkODEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPgxQ7xdL+YCBX1ic5IWX90AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2M2U2YWQ1OS1jZDczLTQ2Y2UtYjY1OC1kNzdjYWRkYjY5NDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNope7+uMPZyDWYTVG1mR7tHgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggxOuQHKg3gsqdd/b7obhtw+Mn/hknXhsusPWPT7djqL2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEdQHbFoTMRD4OR/5Tgdjm8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOQdu8xb0qWxcsAAeJJSbRP+dvd96qCdwrCzGkXq3I2gZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSXyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEzNjZjNjJmLWYzNzItNGQxYi1hNGI5LWUyYTZlYWI0OWQ4MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI5NTUyYTQ1LTZhZmYtNGUzNC1hYTQyLTY3MzIzZjcwZWZhZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDE65AcqDeCyp139vuhuG3D4yf+GSdeGy6w9Y9Pt2OovaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbPFH2bvXQkhv2ONcCzTBNIGXAKU5vw41t0oF4UeOBquiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggXpa2NOcL7FLFf7BU5nZm/ZHYJpi6gCkzn9Q7CEbNNMZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJwgmgFU7pgBDrzjaVS2VX6NVI5hnhLbA2Sm0k0g8Ibp0Rzl/ZVh/Plc66FuPW/U5QQ5AqfYNWyweOFvGZftePM=</c2pa:manifest></metadata></svg>
