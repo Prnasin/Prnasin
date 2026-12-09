@@ -1,63 +1,74 @@
-<!-- STYLE: Terminal / hacker theme. Everything looks like a shell session. -->
+<!-- STYLE: Recruiter-ready resume. Clean, scannable, no distracting GIFs. -->
+
+<h1 align="center">Aparna Singh</h1>
+<p align="center"><b>Software Developer · DevSecOps · Backend & Infrastructure</b><br/>
+B.Tech Computer Science & Business Systems · SoIT, RGPV Bhopal · Graduating May 2027</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=39FF14&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=110&lines=%24+sudo+whoami;%3E+aparna_singh+%7C+devsecops+%7C+sde" alt="terminal intro" />
+  <a href="mailto:prnasinghh@gmail.com"><img src="https://img.shields.io/badge/prnasinghh@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/aparna-singh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="./APARNA_SINGH_SDE_Resume.pdf"><img src="https://img.shields.io/badge/Download_Resume-PDF-success?style=flat&logo=adobeacrobatreader&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Status-Open_to_SDE_roles-brightgreen?style=flat" />
 </p>
 
-```bash
-aparna@github:~$ whoami
-Aparna Singh — Final-year B.Tech CSBS @ SoIT, RGPV Bhopal (2027)
+---
 
-aparna@github:~$ cat mission.txt
-Building scalable, secure, automated infrastructure.
-Zero trust. Secure pipelines. Observability. A little agentic AI.
+### Summary
+Final-year CS student focused on **scalable, secure, automated infrastructure**. Hands-on across full-stack development, application security and agentic AI, with an emphasis on reliable deployments, observability and secure delivery pipelines.
 
-aparna@github:~$ ls ~/projects
-zero-trust-security-engine/   devsecops-pipeline/   nerd-extension/
+### Highlights at a glance
 
-aparna@github:~$ cat ~/projects/*/IMPACT.md
-[zero-trust]   sub-50ms policy eval | 3,000+ logs/sec | 100% endpoints guarded
-[devsecops]    95% less vuln noise  | blocks actively exploited CVEs | $0 cost
-[nerd-ext]     one-click AI code explanations | TF-IDF + LogReg code detection
+| Metric | Result | Project |
+|---|---|---|
+| ⚡ Policy evaluation latency | **< 50 ms** | Zero Trust Security Engine |
+| 📈 Async log ingestion | **3,000+ logs/sec** | Zero Trust Security Engine |
+| 📉 Vulnerability noise | **−95%** | DevSecOps Pipeline |
+| 🛡️ Endpoint coverage | **100%** context-aware access control | Zero Trust Security Engine |
+| 💸 Pipeline running cost | **$0**, zero-touch | DevSecOps Pipeline |
 
-aparna@github:~$ echo $STATUS
-🟢 open to Software Developer roles — prnasinghh@gmail.com
-```
+### Projects
 
-<details>
-<summary><b>$ cat stack.yaml</b> (click to expand)</summary>
+<details open>
+<summary><b>🛡️ Zero Trust Security Engine</b> · NestJS · Redis Streams · JWT · RBAC/ABAC · <i>May–Jun 2026</i></summary>
 
-```yaml
-languages:   [JavaScript, TypeScript, Python, C++]
-backend:     [Node.js, NestJS, Express, Next.js, React]
-devops:      [Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Nginx, AWS]
-databases:   [MySQL, MongoDB, Redis]
-ai_ml:       [LLM APIs, Function Calling, Scikit-learn]
-learning:    DSA in C++
-```
+- Modular NestJS backend with JWT auth, real-time token blacklisting and RBAC management
+- RBAC/ABAC layers built with guards, decorators and a dynamic policy engine
+- Async API gateway on Redis Streams that batch-inserts 3,000+ logs/sec
+- Risk engine that scores IP shifts and request velocity for real-time access decisions
+- 3-tier auto-mitigation via Redis that shuts down brute-force and bot traffic
 </details>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,nodejs,nestjs,docker,kubernetes,terraform,aws,githubactions,redis,mysql,mongodb,linux&theme=dark&perline=15" />
-</p>
+<details>
+<summary><b>🔐 DevSecOps Pipeline</b> · GitHub Actions · Trivy · Docker · Gemini AI · Slack · <i>Aug–Sep 2026</i></summary>
 
-```bash
-aparna@github:~$ git log --stats
-```
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prnasin&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Prnasin&theme=chartreuse-dark&hide_border=true&background=0D1117" />
-</p>
+- Trivy container scans on every push and PR in GitHub Actions
+- CVEs enriched with EPSS exploit probabilities and the CISA KEV catalog
+- CI/CD quality gates that block production deploys carrying actively exploited vulnerabilities
+- Gemini AI triage with a deterministic fallback, so the pipeline never stalls
+- Slack Block Kit alerts carrying risk scores and remediation commands
+</details>
 
-```bash
-aparna@github:~$ ./contact.sh
-```
-[![LinkedIn](https://img.shields.io/badge/--linkedin-0D1117?style=flat-square&logo=linkedin&logoColor=39FF14)](https://www.linkedin.com/in/aparna-singh)
-[![Email](https://img.shields.io/badge/--email-0D1117?style=flat-square&logo=gmail&logoColor=39FF14)](mailto:prnasinghh@gmail.com)
-[![X](https://img.shields.io/badge/--x-0D1117?style=flat-square&logo=x&logoColor=39FF14)](https://x.com/APARNAsinghaniy)
-[![Instagram](https://img.shields.io/badge/--instagram-0D1117?style=flat-square&logo=instagram&logoColor=39FF14)](https://instagram.com/_.whysoprna_)
+<details>
+<summary><b>🤓 Nerd Extension</b> · Chrome Extension · Next.js · Node.js · MySQL · DeepSeek · Scikit-learn · <i>Mar–Apr 2026</i></summary>
 
-```bash
-aparna@github:~$ exit
-logout — thanks for visiting ✨
-```
+- Chrome extension giving one-click, contextual AI explanations and chat for code on any site
+- DeepSeek LLM with function calling for follow-ups and related-problem recommendations
+- Pluggable chatbot SDK for modular, real-time integrations
+- Code-vs-text detection using TF-IDF (character n-grams) + Logistic Regression
+</details>
+
+### Technical skills
+
+| Area | Skills |
+|---|---|
+| Languages | JavaScript, TypeScript, Python, C++ |
+| DevOps & Cloud | Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Nginx, AWS |
+| Frameworks | Node.js, NestJS, React, Next.js, Express |
+| Databases | MySQL, MongoDB, Redis |
+| Other | REST APIs, Microservices, LLM APIs, Scikit-learn, Git |
+
+### Leadership
+**Student Coordinator, The Persona (RGPV)**, Oct 2024 – Jan 2026: led the content team (writing, interviews, performance reviews) and ran quiz and group-discussion events with 200+ participants, plus alumni meetups.
+
+---
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Prnasin&show_icons=true&theme=default&hide_border=true" height="150" /></p>
