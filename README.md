@@ -1,30 +1,63 @@
+<!-- STYLE: Terminal / hacker theme. Everything looks like a shell session. -->
 
-- # 💫 About Me:
-I'm currently working on DevOps.<br>I'm learning DSA in C++.<br>I'm tech enthusiast and always ready to learn and try new technologies.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=39FF14&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=110&lines=%24+sudo+whoami;%3E+aparna_singh+%7C+devsecops+%7C+sde" alt="terminal intro" />
+</p>
 
+```bash
+aparna@github:~$ whoami
+Aparna Singh — Final-year B.Tech CSBS @ SoIT, RGPV Bhopal (2027)
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.whysoprna_) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/APARNAsinghaniy) 
+aparna@github:~$ cat mission.txt
+Building scalable, secure, automated infrastructure.
+Zero trust. Secure pipelines. Observability. A little agentic AI.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Prnasin&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Prnasin&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Prnasin&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+aparna@github:~$ ls ~/projects
+zero-trust-security-engine/   devsecops-pipeline/   nerd-extension/
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Prnasin&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+aparna@github:~$ cat ~/projects/*/IMPACT.md
+[zero-trust]   sub-50ms policy eval | 3,000+ logs/sec | 100% endpoints guarded
+[devsecops]    95% less vuln noise  | blocks actively exploited CVEs | $0 cost
+[nerd-ext]     one-click AI code explanations | TF-IDF + LogReg code detection
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+aparna@github:~$ echo $STATUS
+🟢 open to Software Developer roles — prnasinghh@gmail.com
+```
 
----
-[![](https://visitcount.itsvg.in/api?id=Prnasin&icon=7&color=9)](https://visitcount.itsvg.in)
+<details>
+<summary><b>$ cat stack.yaml</b> (click to expand)</summary>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```yaml
+languages:   [JavaScript, TypeScript, Python, C++]
+backend:     [Node.js, NestJS, Express, Next.js, React]
+devops:      [Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Nginx, AWS]
+databases:   [MySQL, MongoDB, Redis]
+ai_ml:       [LLM APIs, Function Calling, Scikit-learn]
+learning:    DSA in C++
+```
+</details>
 
-<!---
-Prnasin/Prnasin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,nodejs,nestjs,docker,kubernetes,terraform,aws,githubactions,redis,mysql,mongodb,linux&theme=dark&perline=15" />
+</p>
+
+```bash
+aparna@github:~$ git log --stats
+```
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prnasin&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Prnasin&theme=chartreuse-dark&hide_border=true&background=0D1117" />
+</p>
+
+```bash
+aparna@github:~$ ./contact.sh
+```
+[![LinkedIn](https://img.shields.io/badge/--linkedin-0D1117?style=flat-square&logo=linkedin&logoColor=39FF14)](https://www.linkedin.com/in/aparna-singh)
+[![Email](https://img.shields.io/badge/--email-0D1117?style=flat-square&logo=gmail&logoColor=39FF14)](mailto:prnasinghh@gmail.com)
+[![X](https://img.shields.io/badge/--x-0D1117?style=flat-square&logo=x&logoColor=39FF14)](https://x.com/APARNAsinghaniy)
+[![Instagram](https://img.shields.io/badge/--instagram-0D1117?style=flat-square&logo=instagram&logoColor=39FF14)](https://instagram.com/_.whysoprna_)
+
+```bash
+aparna@github:~$ exit
+logout — thanks for visiting ✨
+```
