@@ -51,11 +51,14 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prnasin&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=22d3ee" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Prnasin&theme=tokyonight&hide_border=true&ring=a78bfa&fire=f472b6" />
+  <img width="98%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
 </p>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prnasin&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+</p>
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=Prnasin&theme=tokyonight&hide_border=true&ring=a78bfa&fire=f472b6" />
 </p>
 
 ## 💡 Quote of the Day
