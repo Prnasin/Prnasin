@@ -1,4 +1,4 @@
-<h1 align="center">✨ Aparna Singh</h1>
+<h1 align="center">APARNA SINGH</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Developer+%7C+DevSecOps;Zero+Trust+%7C+CI%2FCD+%7C+Containers;Agentic+AI+%7C+LLM-powered+tooling;Ship+fast.+Ship+secure." alt="Typing SVG" />
